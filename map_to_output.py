@@ -1,0 +1,31 @@
+# map_to_output.py
+
+OUTPUT_COLUMNS = [
+    "Order No.(PO Number)",
+    "Print Date(PO Issue date)",
+    "Shipment Date",
+    "Style Number",
+    "Net price",
+    "Net price unit",
+    "Retail Price",
+    "Retail Price Unit",
+    "Article Text(Style Description)",
+    "Vendor Ref no.",
+    "Quality(Fabric composition)",
+    "Packing Instruction",
+    "Color Combination",
+    "Master Article No.",
+    "Article no",
+    "Article EAN",
+    "Master Carton EAN",
+    "Carton EAN",
+    "Size",
+    "Quantity(Size wise Quantity)",
+    "Pcs(Total size wise quantity)",
+    "Total Pcs",
+    "Crt(Prepack)",
+    "Total Crt",
+    "Total(Style Quantity)",
+    "Style Quantity",
+    "Quantity(Grand Total Quantity)"
+]
